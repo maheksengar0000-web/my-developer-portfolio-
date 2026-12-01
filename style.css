@@ -1,0 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0b16;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    color: #a78bfa;
+    text-align: center;
+    margin: 30px 0;
+}
+
+h2 {
+    color: #c4b5fd;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #cccccc;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+section {
+    background-color: #17172b;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+    border: 1px solid #6d5ce7;
+}
+
+#home {
+    
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+
+.navbar h2 {
+    color: #a78bfa;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+text-align: center;
+    padding: 60px 15px;
+}
+
+#home .intro {
+    color: #a78bfa;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+#home h1 {
+    font-size: 32px;
+    margin: 25px 0;
+}
+
+#home h2 {
+    color: #a78bfa;
+    font-size: 23px;
+}
+
+#home button {
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.skill-card {
+    background-color: #20203a;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border: 1px solid #6d5ce7;
+}
+
+.skill-card h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.skill-card {
+    background-color: #20203a;
+    border: 1px solid #8b5cf6;
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #cccccc;
+}
+.project-card {
+    background-color: #20203a;
+    border: 1px solid #8b5cf6;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+    text-align: center;
+}
+
+.project-card h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #cccccc;
+    margin-bottom: 15px;
+}
+
+.project-card span {
+    color: #a78bfa;
+}
+#contact a {
+    display: inline-block;
+    background-color: #8b5cf6;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+#contact a:hover {
+    background-color: #a78bfa;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
